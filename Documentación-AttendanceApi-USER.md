@@ -147,7 +147,6 @@
     <tr> 
       <th valign="top"> URL Params </th> 
       <td>
-
         <b>Required:</b> <br> 
         <br>
         <span class="caption">Body</span>
@@ -173,7 +172,6 @@
         <br>
         <code>role=["admin" or "employee"]</code> 
         <br>
-
       </td>
       </td> 
     </tr> 
