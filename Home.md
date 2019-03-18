@@ -1,1 +1,1 @@
-Welcome to the AttendanceApi wiki!
+Documentación para utilizar AttendanceApi
