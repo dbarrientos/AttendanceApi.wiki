@@ -65,7 +65,7 @@
           }
         </pre> 
         <br><br>
-        <span class="caption">Headers</span>
+        <span class="caption">URL</span>
         <br>
         <pre>
           /users?rl=employee&firstname=rodrigo
