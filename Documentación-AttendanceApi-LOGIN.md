@@ -62,7 +62,7 @@
       <th valign="top"> Error Response </th> 
       <td> 
         <b>Code:</b> 401 UNAUTHORIZED <br> 
-        <b>Content:</b> <code> { message : "Unauthorized request" }</code>
+        <b>Content:</b> <code> { message : "Invalid credentials" }</code>
       </td> 
     </tr> 
     <tr> 
@@ -140,7 +140,7 @@
       <th valign="top"> Error Response </th> 
       <td> 
         <b>Code:</b> 401 UNAUTHORIZED <br> 
-        <b>Content:</b> <code> { message : "Unauthorized request" }</code>
+        <b>Content:</b> <code> { message : "Invalid credentials" }</code>
       </td> 
     </tr> 
     <tr> 
